@@ -31,8 +31,8 @@ Chúng tôi xây dựng sản phẩm chủ yếu bằng:
 ## 📅 Hoạt động gần đây
 <!-- START -->
 <ul>
-  <li><strong>Tools-Cloud-Backup</strong> – cập nhật: 10 ngày trước</li>
-  <li><strong>.github</strong> – cập nhật: 16 ngày trước</li>
+  <li><strong>Tools-Cloud-Backup</strong> – cập nhật: 11 ngày trước</li>
+  <li><strong>.github</strong> – cập nhật: 17 ngày trước</li>
   <li><strong>WorkShop-BuildFirstWebHTMLCSS</strong> – cập nhật: 28 ngày trước</li>
   <li><strong>WorkShop-JsBasic</strong> – cập nhật: 28 ngày trước</li>
 </ul>
