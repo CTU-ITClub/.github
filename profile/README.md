@@ -33,8 +33,8 @@ Chúng tôi xây dựng sản phẩm chủ yếu bằng:
 <ul>
   <li><strong>Tools-Cloud-Backup</strong> – cập nhật: 1 tháng trước</li>
   <li><strong>.github</strong> – cập nhật: 1 tháng trước</li>
-  <li><strong>WorkShop-BuildFirstWebHTMLCSS</strong> – cập nhật: 1 tháng trước</li>
-  <li><strong>WorkShop-JsBasic</strong> – cập nhật: 1 tháng trước</li>
+  <li><strong>WorkShop-BuildFirstWebHTMLCSS</strong> – cập nhật: 2 tháng trước</li>
+  <li><strong>WorkShop-JsBasic</strong> – cập nhật: 2 tháng trước</li>
 </ul>
 <!-- END -->
 
